@@ -37,7 +37,7 @@ format:
 **오늘 만들 자료**　한 쪽 브리핑에서 시작해, 확정된 결정을 웹 보고서와 발표 슬라이드에 담아요.
 :::
 ::: {.column width="47%"}
-![회의 자료를 검토하는 운영위원회의 가상 장면](assets/forum-intro-watercolor.png){width=100%}
+![회의 자료를 검토하는 운영위원회의 가상 장면](assets/forum-meeting-three-pigments.jpg){width=100%}
 :::
 :::::
 
@@ -234,7 +234,7 @@ ChatGPT 프로젝트는 이 세 가지를 한 작업 공간에 모아 두는 기
 완성본에서 권고와 편성표가 함께 바뀌었는지 확인해요.
 :::
 ::: {.column width="42%"}
-![두 회의 편성안을 책상 위에 펼쳐 놓은 장면](assets/forum-options-watercolor.png){width=100%}
+![두 회의 편성안을 책상 위에 펼쳐 놓은 장면](assets/forum-options-three-pigments.jpg){width=100%}
 :::
 :::::
 
