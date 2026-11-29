@@ -1,0 +1,30 @@
+<style>
+.reveal .controls,
+.reveal .progress,
+.reveal .slide-number { display: none !important; }
+.reveal .slides section { overflow-wrap: break-word; padding: 36px 56px 40px; }
+.reveal .slides section h2 { font-size: 42px; line-height: 1.18; margin-bottom: 22px; }
+.reveal .slides section p, .reveal .slides section li { font-size: 24px; line-height: 1.43; }
+.reveal .slides section table { font-size: 22px; line-height: 1.32; }
+.reveal .slides section th, .reveal .slides section td { padding: 9px 13px; }
+.reveal .slides section blockquote p { font-size: 23px; }
+.reveal .slides section img { max-height: 390px; object-fit: contain; }
+.reveal .slides section.forum-cover { padding-top: 145px; }
+.reveal .slides section.forum-cover h2 { font-size: 74px; line-height: 1.12; margin-bottom: 28px; }
+.reveal .slides section.forum-cover p { max-width: 900px; font-size: 30px; }
+.reveal .slides section.forum-cover p:last-of-type { font-size: 21px; margin-top: 42px; }
+</style>
+<script>
+document.addEventListener('click', (event) => {
+  const deck = window.Reveal;
+  const screen = document.querySelector('.reveal');
+  if (!deck?.isReady() || !screen?.contains(event.target) ||
+      event.defaultPrevented || event.button !== 0 || deck.isOverview() ||
+      event.target.closest('a,button,input,textarea,select,label,summary,iframe,[contenteditable]') ||
+      window.getSelection()?.toString()) return;
+
+  const bounds = screen.getBoundingClientRect();
+  if (event.clientX < bounds.left + bounds.width / 2) deck.left();
+  else deck.right();
+});
+</script>
