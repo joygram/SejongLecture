@@ -1,5 +1,11 @@
 # AI와 함께 쓰고, 우리 판단으로 완성하기
 
+## 강연 자료 읽기
+
+- [강연 슬라이드](https://joygram.github.io/SejongLecture/slides/sejong-ai-writing.html)에서 팀 메모가 서론, 차트, 공유문으로 바뀌는 과정을 따라갑니다.
+- [상세 아티클](https://joygram.github.io/SejongLecture/lecture-guide.html)에서는 같은 응시인원 표를 두고 어떤 문장을 채택하고 무엇을 확인할지, 팀 보고서의 저자 입장에서 읽을 수 있습니다.
+
+
 <p align="center">
   <img src="slides/assets/writing-companion.png" alt="사람이 질문과 자료를 살피고 AI의 도움으로 글을 만드는 모습" width="640">
 </p>
